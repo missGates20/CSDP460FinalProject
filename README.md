@@ -1,4 +1,6 @@
 # CSDP460termproject
 Fall 2026 Intro to AI Final Project
+
 Project Title: Titanic Survival Prediction Using Logistic Regression Model
+
 How accurate can the model predict which passengers survived the Titanic sinking based on data about the passengers?

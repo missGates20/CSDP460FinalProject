@@ -9,16 +9,15 @@
 - Evaluation: >78% accuracy for successful model.
   
 ## Current progress
-- What is done and working now?
-- What have you started but not finished?
-- What has changed since your proposal video, and why?
+- What is done and working now?: I have the data I'm supposed to be working with. I followed a YouTube tutorial on how to make a logistic regression model, and I ended up with a model with 100% accuracy. That doesn't seem correct.
+- What have you started but not finished?: The written proposal.
+- What has changed since your proposal video, and why?: N/A
 
 ## Risks and challenges
-- List your current risks and challenges: data, code, method, time, or anything else.
-- For each one: how likely is it, and what is your plan B?
+- List your current risks and challenges: trying to figure out if my model is working as it should. I don't think 100% accuracy is possible here. I think I need to look into how to randomize the train and test data.
 
 ## Timeline to Dec 2
-Nov 16: Written proposal
+~~Nov 16~~ Nov 25: Written proposal
 
 Nov 25: Preliminary working model
 

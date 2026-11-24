@@ -2,12 +2,12 @@
 #### Jossie Gates CSDP 460 Fall 2026
 
 ## Detailed project plan
-- Goal: what question you are answering or what you are building.
-- Data or environment: what your project runs on, and where it comes from.
+- Goal: Creating a logistic regression model that will predict which passengers survived the Titanic sinking based on data about the passengers.
+- Data or environment: The project will run in Google Colab. Data is from the Seaborn Python library. 
 - Method: Logistic Regression Model
-- Comparison point: what you will compare your result against.
-- Evaluation: how you will know it worked; what result would count as success.
-
+- Comparison point: Predicting that everyone did not survive the sinking (~62% accuracy).
+- Evaluation: >78% accuracy for successful model.
+  
 ## Current progress
 - What is done and working now?
 - What have you started but not finished?

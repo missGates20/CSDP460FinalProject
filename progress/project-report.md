@@ -24,3 +24,21 @@ Nov 25: Preliminary working model
 Nov 30: Finalized model, and try to check whether the model is equally accurate for men and women.
 
 Dec 2: Completed final project
+
+
+## Version 1.5
+## Current progress
+- Written proposal is complete.
+
+## Risks and challenges
+- List your current risks and challenges: Currently still trying to fix the accuracy issue. One problem may be from the duplicate representation in the dataset (for example: survived vs alive, sex vs who vs adult_male, embarked vs embark_town, pclass vs class)
+
+## Timeline update:
+
+Nov 25: Preliminary working model
+
+~~Nov 16~~ ~~Nov 25~~ Nov 29: Written proposal
+
+Nov 30: Finalized model, and try to check whether the model is equally accurate for men and women.
+
+Dec 2 (or 4): Completed final project

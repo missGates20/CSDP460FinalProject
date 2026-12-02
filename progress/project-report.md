@@ -17,7 +17,7 @@
 - List your current risks and challenges: trying to figure out if my model is working as it should. I don't think 100% accuracy is possible here. I think I need to look into how to randomize the train and test data.
 
 ## Timeline to Dec 2
-~~Nov 16~~ Nov 25: Written proposal
+Nov 25: Written proposal
 
 Nov 25: Preliminary working model
 
@@ -37,8 +37,26 @@ Dec 2: Completed final project
 
 Nov 25: Preliminary working model
 
-~~Nov 16~~ ~~Nov 25~~ Nov 29: Written proposal
+Nov 29: Written proposal
 
 Nov 30: Finalized model, and try to check whether the model is equally accurate for men and women.
 
 Dec 2 (or 4): Completed final project
+
+
+## Version 2
+## Current progress
+- Model is now at baseline accuracy.
+
+## Risks and challenges
+- List your current risks and challenges: I decreased number of duplicate variables to use and was able to get the model to baseline accuracy. I'm now trying to get the accuracy higher. I think I may need to further evaluate how the model is being trained.
+
+## Timeline update:
+
+Nov 25: Preliminary working model
+
+Nov 29: Written proposal
+
+Dec 2: Finalized model, and try to check whether the model is equally accurate for men and women.
+
+Dec 4: Completed final project

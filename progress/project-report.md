@@ -78,4 +78,4 @@ Dec 4: Completed final presentation
 
 Dec 8: Finalized model, and try to check whether the model is equally accurate for men and women.
 
-Dec 9: Completed project Submission.
+Dec 9: Complete project submission.

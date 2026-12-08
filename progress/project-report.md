@@ -60,3 +60,22 @@ Nov 29: Written proposal
 Dec 2: Finalized model, and try to check whether the model is equally accurate for men and women.
 
 Dec 4: Completed final project
+
+## Version 4
+## Current progress
+- Final presentation given on December 4. I now have a better understanding of the model.
+
+## Risks and challenges
+- List your current risks and challenges: My model isn't using all of the variables to make its prediction. Also, some of the variables have empty data. Lastly, I need to convert some of my string data into numbers so that the model can use it.
+
+## Timeline update (Final due date December 11 @5pm):
+
+Nov 25: Preliminary working model
+
+Nov 29: Written proposal
+
+Dec 4: Completed final presentation
+
+Dec 8: Finalized model, and try to check whether the model is equally accurate for men and women.
+
+Dec 9: Completed project Submission.

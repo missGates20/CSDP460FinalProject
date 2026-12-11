@@ -101,3 +101,4 @@ Dec 8: Finalized model, and try to check whether the model is equally accurate f
 Dec 11: Complete project submission.
 
 ## Version 5 (Final, December 11th)
+Project is complete. All documentation was uploaded at 2:50pm.

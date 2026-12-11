@@ -6,11 +6,11 @@ Project Title: Titanic Survival Prediction Using Logistic Regression Model
 How accurate can the model predict which passengers survived the Titanic sinking based on data about the passengers?
 
 File contents:
-* Gates_Model - The Google Colab notebook exported as .ipynb.
+* Gates_Model.ipynb - The Google Colab notebook with its results.
 * requirements.txt - The Python libraries needed in the notebook.
 
 Folders contents:
 * presentations - Proposal Presentation, Final Presentation
 * progress - Versioned Progress Document
-* textdocs - Written Proposal, Model Summary and Results
+* textdocs - Written Proposal, Written Model Summary and Results
 

@@ -1,5 +1,5 @@
 # CSDP460FinalProject
-Fall 2026 Intro to AI Final Project
+Fall 2026 Intro to AI Final Project - Jossie Gates
 
 Project Title: Titanic Survival Prediction Using Logistic Regression Model
 

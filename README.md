@@ -13,5 +13,5 @@ File contents:
 Folders contents:
 * presentations - Proposal Presentation, Final Presentation
 * progress - Versioned Progress Document
-* textdocs - Written Proposal,  Model Explanation/Walkthrough, Results
+* textdocs - Written Proposal,  Model Summary and Results
 

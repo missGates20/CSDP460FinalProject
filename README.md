@@ -5,7 +5,7 @@ Project Title: Titanic Survival Prediction Using Logistic Regression Model
 
 How accurate can the model predict which passengers survived the Titanic sinking based on data about the passengers?
 
-Folders:
+Folders contents:
 * presentations - Proposal Presentation, Final Presentation
 * progress - Versioned Progress Document
 * textdocs - Written Proposal

@@ -1,4 +1,4 @@
-# CSDP460termproject
+# CSDP460FinalProject
 Fall 2026 Intro to AI Final Project
 
 Project Title: Titanic Survival Prediction Using Logistic Regression Model

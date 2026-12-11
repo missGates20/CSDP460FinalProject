@@ -1,5 +1,6 @@
 # Project Report
 #### Jossie Gates CSDP 460 Fall 2026
+#### November 24, 2026
 
 ## Detailed project plan
 - Goal: Creating a logistic regression model that will predict which passengers survived the Titanic sinking based on data about the passengers.
@@ -26,7 +27,7 @@ Nov 30: Finalized model, and try to check whether the model is equally accurate 
 Dec 2: Completed final project
 
 
-## Version 1.5
+## Version 1.5 (November 29th)
 ## Current progress
 - Written proposal is complete.
 
@@ -44,7 +45,7 @@ Nov 30: Finalized model, and try to check whether the model is equally accurate 
 Dec 2 (or 4): Completed final project
 
 
-## Version 2
+## Version 2 (December 2nd)
 ## Current progress
 - Model is now at baseline accuracy.
 
@@ -61,7 +62,7 @@ Dec 2: Finalized model, and try to check whether the model is equally accurate f
 
 Dec 4: Completed final project
 
-## Version 4
+## Version 3 (December 8th)
 ## Current progress
 - Final presentation given on December 4. I now have a better understanding of the model.
 
@@ -80,7 +81,7 @@ Dec 8: Finalized model, and try to check whether the model is equally accurate f
 
 Dec 9: Complete project submission.
 
-## Version 5 (Dec 11)
+## Version 4 (December 11)
 ## Current progress
 - Model works as expected, and is successful. I used ChatGPT and Gemini to help structure and build parts of the model.
 
@@ -99,4 +100,4 @@ Dec 8: Finalized model, and try to check whether the model is equally accurate f
 
 Dec 11: Complete project submission.
 
-## Version 6 (Final)
+## Version 5 (Final, December 11th)

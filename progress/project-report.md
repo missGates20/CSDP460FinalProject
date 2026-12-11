@@ -79,3 +79,24 @@ Dec 4: Completed final presentation
 Dec 8: Finalized model, and try to check whether the model is equally accurate for men and women.
 
 Dec 9: Complete project submission.
+
+## Version 5 (Dec 11)
+## Current progress
+- Model works as expected, and is successful. I used ChatGPT and Gemini to help structure and build parts of the model.
+
+## Risks and challenges
+- List your current risks and challenges: I still want to see if my model is equally accurate for men and women.
+
+## Timeline update (Final due date December 11 @5pm):
+
+Nov 25: Preliminary working model
+
+Nov 29: Written proposal
+
+Dec 4: Completed final presentation
+
+Dec 8: Finalized model, and try to check whether the model is equally accurate for men and women.
+
+Dec 11: Complete project submission.
+
+## Version 6 (Final)

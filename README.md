@@ -8,5 +8,5 @@ How accurate can the model predict which passengers survived the Titanic sinking
 Folders contents:
 * presentations - Proposal Presentation, Final Presentation
 * progress - Versioned Progress Document
-* textdocs - Written Proposal
+* textdocs - Written Proposal, Results
 

@@ -7,7 +7,7 @@ How accurate can the model predict which passengers survived the Titanic sinking
 
 File contents:
 * Gates_Model.ipynb - The Google Colab notebook with its results.
-* requirements.txt - The Python libraries needed in the notebook.
+* requirements.txt - The Python libraries used in the notebook.
 
 Folders contents:
 * presentations - Proposal Presentation, Final Presentation
